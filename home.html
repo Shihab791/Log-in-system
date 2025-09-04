@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <main class="flex justify-center">
+        <div class="mockup-phone">
+  <div class="mockup-phone-camera"></div>
+  <div class="mockup-phone-display text-white grid place-content-center">
+    <div>
+        <div class="stats shadow">
+  <div class="stat">
+    <div id="acc-balance" class="stat-value">9400</div>
+    <div class="stat-desc">Available Balance</div>
+  </div>
+</div>
+<div class="divider divider-info"></div>
+<div>
+    <button id="btn-show-add-money" class="btn btn-lg">Add Money</button>
+    <button id="btn-show-cash-out" class="btn btn-lg">Cash Out</button>
+</div>
+<div class="divider divider-info"></div>
+<!-- add money form -->
+ <div id="add-money-form" class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+      <div class="card-body">
+        <fieldset class="fieldset">
+          <label class="label">Amount</label>
+          <input id="input-add-money" type="text" class="input" placeholder="amount" />
+          <label class="label">Pin</label>
+          <input id="input-pin-number" type="password" class="input" placeholder="Pin Number" />
+          <button id="btn-add-money" class="btn btn-neutral mt-4">Add Money</button>
+        </fieldset>
+      </div>
+      </div> 
+      <!-- cash out form start -->
+       <div id="cash-out-form" class=" hidden card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+      <div class="card-body">
+        <fieldset class="fieldset">
+          <label class="label">Amount</label>
+          <input id="input-cash-out-money" type="text" class="input" placeholder="amount" />
+          <label class="label">Pin</label>
+          <input id="input-pin-number-cash-out" type="password" class="input" placeholder="Pin Number" />
+          <button id="btn-cash-out" class="btn btn-neutral mt-4">Cash out</button>
+        </fieldset>
+      </div>
+        <!-- cash out end -->
+    </div>
+  </div>
+</div>
+    </main>
+    <script src="js/home.js"></script>
+    <script src="js/cashOut.js"></script>
+    <script src="js/feacture.js"></script>
+</body>
+</html>
